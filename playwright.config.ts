@@ -46,7 +46,7 @@ export default defineConfig({
   },
   projects: [
     // Runs once: logs in through the UI and saves .auth/user.json.
-    { name: 'setup', testMatch: /.*\.setup\.ts/ },
+    { name: 'setup', testMatch: /auth\.setup\.ts/ },
     {
       name: 'chromium-ui',
       use: { ...devices['Desktop Chrome'] },
