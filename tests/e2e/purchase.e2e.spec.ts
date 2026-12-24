@@ -9,7 +9,7 @@ import { test, expect } from '../../fixtures/baseFixtures';
 
 test.describe('Purchase journey @smoke', () => {
   test('logged-in user can add a backpack to the cart', async ({ inventoryPage, page }) => {
-    await inventoryPage.goto('/');
+    await inventoryPage.goto('/inventory.html');
     await inventoryPage.expectLoaded();
     await inventoryPage.addToCart('Sauce Labs Backpack');
     await inventoryPage.expectCartCount(1);
