@@ -1,0 +1,30 @@
+{
+  "name": "playwright-framework-ai-claude-code",
+  "version": "1.0.0",
+  "description": "Modern Playwright + TypeScript framework: layered tests/pages/fixtures/data/api/config, AI rules for Claude Code and Copilot, versioned prompt templates, Playwright MCP flow, schema-validated API clients, data factories and CI.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:ui": "playwright test --project=chromium-ui",
+    "test:api": "playwright test --project=chromium-api",
+    "test:e2e": "playwright test --project=chromium-e2e",
+    "test:debug": "playwright test --debug",
+    "test:ui-mode": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "lint:locators": "node utils/check-locators.js",
+    "install:browsers": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.6.0",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

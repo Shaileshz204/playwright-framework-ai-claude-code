@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "lib": ["ES2022", "DOM"],
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "outDir": "dist",
+    "rootDir": ".",
+    "types": ["node"],
+    "useDefineForClassFields": true
+  },
+  "include": ["playwright.config.ts", "config/**/*", "pages/**/*", "fixtures/**/*", "data/**/*", "api/**/*", "tests/**/*", "utils/**/*"],
+  "exclude": ["node_modules", "dist", "test-results", "playwright-report"]
+}
