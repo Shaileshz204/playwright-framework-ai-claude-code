@@ -1,0 +1,1 @@
+{"_comment":"Example only. Copy to .mcp.json (Claude Code) to let an agent drive a browser via Playwright MCP. See docs/mcp-flow.md. Never put credentials in this file.","mcpServers":{"playwright":{"args":["-y","@playwright/mcp@latest"],"command":"npx"}}}
